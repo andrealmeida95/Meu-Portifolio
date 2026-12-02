@@ -137,6 +137,10 @@
         <svg class="w-4 h-4 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
         Interação Humano Computador
       </button>
+      <button onclick="openSubject('projeto-integrador', event)" class="tab-btn flex-1 min-w-[180px] py-2.5 px-4 rounded-lg text-sm font-semibold transition-all duration-200 flex items-center justify-center gap-2 text-slate-400 hover:text-white hover:bg-slate-800/50">
+        <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 9l8-4.5M12 12L4 7.5m8 4.5v9"/></svg>
+        Projeto Integrador
+      </button>
     </nav>
 
     <style>
@@ -548,7 +552,7 @@
             </div>
 
             <div class="flex flex-wrap gap-3 mt-5 pt-4 border-t border-slate-800/80">
-               <a href="Atividade em Sala - Criação de Persona Restaurante no Canva (3DSM) (1).pdf" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition-all">
+               <a href="atividadesala.pdf" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition-all">
                 <svg class="w-4 h-4 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V7.5L14.5 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><polyline points="14 3 14 8 20 8"/></svg>
                 Atividade Proposta (PDF)
               </a>
@@ -564,6 +568,68 @@
 
     </section>
 
+    <!-- ======================================================= -->
+    <!-- MATÉRIA 4: PROJETO INTEGRADOR                           -->
+    <!-- ======================================================= -->
+    <section id="projeto-integrador" class="subject-content hidden space-y-8 animate-fadeIn">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-1.5 h-6 bg-cyan-500 rounded-full"></div>
+          <h2 class="text-xl font-bold text-white tracking-wide">Projeto Integrador</h2>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-xl border border-slate-800 overflow-hidden">
+          <div class="grid grid-cols-1 md:grid-cols-[220px_1fr]">
+            <div class="bg-gradient-to-br from-cyan-500/15 via-blue-500/10 to-emerald-500/10 p-6 flex items-center justify-center border-b md:border-b-0 md:border-r border-slate-800">
+              <img src="ciclokids-mascote.png" alt="Mascote do projeto CicloKids" class="w-36 h-36 object-contain drop-shadow-2xl">
+            </div>
+
+            <div class="p-6">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                  <span class="inline-flex px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-mono mb-2">Projeto Integrador</span>
+                  <h3 class="text-2xl font-bold text-white">CicloKids</h3>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-xs font-mono">Em desenvolvimento</span>
+              </div>
+
+              <p class="text-sm text-slate-300 leading-relaxed mb-5">
+                Plataforma educativa e gamificada voltada ao público infantil, com atividades, catálogo de vídeos, acompanhamento familiar, recursos de inclusão e painel administrativo.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+                <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                  <span class="text-xs font-bold text-cyan-400 uppercase tracking-wider block mb-1">Frontend</span>
+                  <p class="text-sm text-slate-300">React 19, React Router, Vite 8 e Lucide React</p>
+                </div>
+                <div class="bg-slate-900/80 p-3 rounded-lg border border-slate-800">
+                  <span class="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">Backend</span>
+                  <p class="text-sm text-slate-300">Spring Boot 3.5, Java 25, MongoDB e JWT</p>
+                </div>
+              </div>
+
+              <div class="bg-slate-900/80 p-4 rounded-lg border border-slate-800 mb-5">
+                <span class="text-xs font-bold text-indigo-400 uppercase tracking-wider block mb-2">Principais funcionalidades</span>
+                <div class="flex flex-wrap gap-2 text-xs">
+                  <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 border border-slate-700">Autenticação JWT</span>
+                  <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 border border-slate-700">Perfil infantil</span>
+                  <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 border border-slate-700">Quizzes</span>
+                  <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 border border-slate-700">Vídeos do YouTube</span>
+                  <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 border border-slate-700">Painel administrativo</span>
+                  <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 border border-slate-700">Recursos inclusivos</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-4 border-t border-slate-800/80">
+                <a href="https://github.com/Guxt4P/ciclokids" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition-all">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  Ver repositório no GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <footer class="mt-16 pt-8 border-t border-slate-800/80 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
